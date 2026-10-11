@@ -1,0 +1,4 @@
+﻿"Model","TotalSeconds","LoadSeconds","PromptTokens","PromptSeconds","PromptTokensPerSecond","GeneratedTokens","GenerationSeconds","TokensPerSecond","ProcessorInfo","Status"
+"qwen35-4b-64k:latest","33.15","4.25","51","0.15","338.14","2889","28.75","100.5","qwen35-4b-64k:latest    86cc92158529    5.2 GB    100% GPU     65536      llamacpp    4 minutes from now","OK"
+"qwen3:4b","51.17","12.31","58","0.08","726.54","5271","38.78","135.92","qwen3:4b    359d7dd4bcda    3.2 GB    100% GPU     4096       llamacpp    4 minutes from now","OK"
+"qwen3:8b","56.22","3.49","58","0.2","292.18","3447","52.53","65.62","qwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       llamacpp    4 minutes from now","OK"
